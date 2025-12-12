@@ -1,0 +1,8 @@
+[build]
+  publish = "docs/"
+
+[[redirects]]
+  from = "https://bitty.alanwsmith.com/*"
+  to = "https://www.bitty-js.com/:splat"
+  status = 301
+  force = true
